@@ -113,3 +113,94 @@ ffmpeg -framerate 30 -i frames/%05d.png -c:v libx264 -pix_fmt yuv420p -crf 18 -m
 ## Observação de compatibilidade
 
 Não use todos os motores de física simultaneamente: Cannon-es, Rapier e Ammo.js são alternativas. R3F/Drei pertencem ao fluxo React, enquanto a demo básica pode usar Three.js diretamente. Antes de produção, fixe versões, confira peer dependencies, licenças e manutenção dos projetos.
+
+## 9. Sites para baixar modelos 3D e assets gratuitos
+
+Esta seção reúne sites para encontrar modelos, personagens, animações, materiais, texturas e objetos para compor as cenas. Os links levam às bibliotecas ou páginas de busca. **Gratuito para baixar não significa automaticamente liberado para uso comercial**: confira a licença do item específico e guarde uma cópia/registro dela.
+
+| Site | Link direto | O que encontrar | Atenção à licença |
+|---|---|---|---|
+| Poly Haven | https://polyhaven.com/models | Modelos realistas, objetos, móveis, plantas e assets para render. | Assets publicados sob CC0; uso comercial permitido e crédito não obrigatório. Veja a [licença oficial](https://polyhaven.com/license). |
+| Quaternius | https://quaternius.com/ | Personagens, animais, natureza, construções, veículos e kits low-poly. | Uso comercial permitido conforme a licença do pack; não redistribua os arquivos como uma biblioteca/pack independente. Confira https://quaternius.com/license.html. |
+| Kenney | https://kenney.nl/assets | Kits de jogos, objetos, cenários e modelos 3D estilizados. | Assets dos packs indicados como CC0; confira a página do pack e os termos oficiais. |
+| KayKit | https://kaylousberg.com/ | Kits low-poly, personagens, ambientes, props e animações. | Muitos packs gratuitos são CC0; confirme a licença do pack escolhido. |
+| Sketchfab — modelos baixáveis | https://sketchfab.com/search?features=downloadable&type=models | Grande variedade: arquitetura, veículos, personagens, objetos e scans. | Licença varia por modelo. Evite itens marcados como Non-Commercial ou Editorial para projetos comerciais. Confira atribuição e restrições antes de usar. |
+| Poly Pizza | https://poly.pizza/ | Modelos low-poly, objetos e elementos de cenário. | Licença pode variar por modelo; confirme se é CC0 ou CC-BY e dê crédito quando exigido. |
+| ambientCG | https://ambientcg.com/ | Materiais PBR, superfícies, texturas e HDRIs; útil para criar materiais realistas. | Assets sob CC0 1.0; confira https://docs.ambientcg.com/license/. |
+| Mixamo | https://www.mixamo.com/ | Personagens humanoides, rigging automático e animações como caminhar, correr e gesticular. | Requer conta Adobe; observe os termos de uso da Adobe e as condições para redistribuir personagens/arquivos. |
+| NASA 3D Resources | https://nasa3d.arc.nasa.gov/ | Planetas, luas, sondas, satélites, foguetes e modelos científicos/espaciais. | Verifique as orientações de uso de cada recurso; logos, imagens de terceiros e materiais de parceiros podem ter regras próprias. |
+| Smithsonian 3D | https://3d.si.edu/ | Artefatos históricos, objetos culturais, espécimes e digitalizações científicas. | Alguns itens são Smithsonian Open Access/CC0; outros podem ter direitos de terceiros. Verifique a indicação de direitos em cada item. |
+| OpenGameArt | https://opengameart.org/ | Modelos, texturas, sprites, sons e outros assets para jogos. | Licenças variadas (CC0, CC-BY, CC-BY-SA, GPL e outras); respeite atribuição e obrigações da licença individual. |
+| itch.io — assets | https://itch.io/game-assets/free/tag-3d | Packs gratuitos ou pay-what-you-want, incluindo modelos e ambientes 3D. | Cada criador define os termos. Leia a licença e a descrição do pack antes de baixar. |
+| CGTrader — modelos gratuitos | https://www.cgtrader.com/free-3d-models | Modelos de objetos, veículos, arquitetura, personagens e produtos. | Confira a licença e as condições de cada página; existem itens gratuitos e pagos. |
+| TurboSquid — modelos gratuitos | https://www.turbosquid.com/Search/3D-Models/free | Modelos 3D de várias categorias e formatos. | Confira a licença específica e as restrições de uso/redistribuição do modelo. |
+| Fab — conteúdo gratuito | https://www.fab.com/ | Modelos, ambientes, materiais e assets para projetos 3D. | A licença é indicada na página do produto; verifique restrições de engine, redistribuição e uso comercial. |
+| BlenderKit | https://www.blenderkit.com/ | Modelos, materiais, HDRIs e assets integrados ao Blender. | Há conteúdo gratuito e pago; confira o tipo de licença e as condições de cada asset. |
+| Blend Swap | https://www.blendswap.com/ | Cenas e modelos compartilhados pela comunidade Blender, normalmente em .blend. | Licença varia por envio; confirme atribuição, uso comercial e possibilidade de modificação. |
+| 3D Valley | https://3dvalley.com/library | Biblioteca de modelos, texturas, HDRIs, áudio e outros assets. | A biblioteca declara conteúdo CC0, mas confira a origem/licença informada para cada asset e os termos do próprio serviço. |
+
+### Qual site escolher?
+
+- **Modelos realistas para vídeos cinematográficos:** comece por Poly Haven.
+- **Personagens, animais e cenários low-poly:** Quaternius, Kenney e KayKit.
+- **Personagens animados:** Mixamo para rigging/animações; Quaternius e KayKit para packs de personagens.
+- **Modelos muito específicos:** Sketchfab, CGTrader, TurboSquid e Fab; filtre e confira licença individual.
+- **Planetas e objetos espaciais:** NASA 3D Resources.
+- **Objetos históricos e científicos:** Smithsonian 3D.
+- **Texturas e materiais realistas:** ambientCG e Poly Haven.
+- **Assets variados para protótipos:** OpenGameArt e itch.io.
+
+### Formatos recomendados para Three.js
+
+| Formato | Uso | Recomendação |
+|---|---|---|
+| .glb | Modelo 3D, materiais, texturas e animações em um único arquivo binário glTF. | **Preferencial** para carregar no Three.js. |
+| .gltf | Formato glTF com arquivos externos (binários e texturas). | Ótimo, mas mantenha juntos todos os arquivos referenciados. |
+| .fbx | Personagens rigados e animações; comum em pipelines de 3D. | Pode exigir ajustes de escala, materiais e animação. |
+| .obj + .mtl | Geometria e materiais básicos. | Mais limitado; texturas precisam acompanhar os arquivos. |
+| .blend | Projeto-fonte do Blender. | Abra no Blender e exporte para .glb/.gltf antes de carregar no navegador. |
+
+### Carregar um modelo GLB no Three.js
+
+Instale/tenha o pacote `three` no projeto e coloque o arquivo, por exemplo, em `public/models/objeto.glb`. Exemplo com o loader oficial:
+
+```js
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+const loader = new GLTFLoader();
+
+loader.load(
+  '/models/objeto.glb',
+  (gltf) => {
+    const model = gltf.scene;
+    model.position.set(0, 0, 0);
+    model.scale.set(1, 1, 1);
+    scene.add(model);
+
+    // Se o arquivo tiver animações:
+    if (gltf.animations.length > 0) {
+      const mixer = new THREE.AnimationMixer(model);
+      gltf.animations.forEach((clip) => mixer.clipAction(clip).play());
+      // Atualize mixer.update(deltaSeconds) no loop de animação.
+    }
+  },
+  (progress) => {
+    if (progress.total > 0) {
+      console.log(`Carregado: ${(progress.loaded / progress.total * 100).toFixed(1)}%`);
+    }
+  },
+  (error) => console.error('Erro ao carregar o modelo:', error)
+);
+```
+
+### Controle de licença dos assets
+
+Antes de colocar um arquivo no vídeo ou projeto:
+1. Abra a página exata do modelo e leia a licença daquele item.
+2. Confirme se permite uso comercial, edição e publicação em vídeo.
+3. Veja se exige crédito/atribuição e inclua-o nos créditos quando necessário.
+4. Não redistribua o arquivo 3D original como se fosse seu nem venda packs de assets sem permissão.
+5. Registre nome, autor, URL, licença e data de download no arquivo `ASSET-LICENSE-REGISTER.csv` criado pelo instalador.
+
+Os sites são fontes externas: o instalador não baixa todos os modelos automaticamente. Escolha somente os arquivos necessários para cada cena.
