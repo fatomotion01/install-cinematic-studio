@@ -1,0 +1,255 @@
+{
+  "title": "Cinematic 3D Studio resource catalog",
+  "sections": [
+    {
+      "name": "Motor 3D e estrutura principal",
+      "items": [
+        [
+          "Three.js",
+          "https://github.com/mrdoob/three.js",
+          "3D engine"
+        ],
+        [
+          "React Three Fiber",
+          "https://github.com/pmndrs/react-three-fiber",
+          "React renderer for Three.js"
+        ],
+        [
+          "Drei",
+          "https://github.com/pmndrs/drei",
+          "R3F helpers"
+        ],
+        [
+          "Postprocessing",
+          "https://github.com/pmndrs/postprocessing",
+          "Cinematic effects"
+        ],
+        [
+          "Detect GPU",
+          "https://github.com/pmndrs/detect-gpu",
+          "GPU capability detection"
+        ]
+      ]
+    },
+    {
+      "name": "Câmeras cinematográficas e animação",
+      "items": [
+        [
+          "GSAP",
+          "https://github.com/greensock/GSAP",
+          "Animation timelines"
+        ],
+        [
+          "Camera Controls",
+          "https://github.com/yomotsu/camera-controls",
+          "Smooth camera control"
+        ],
+        [
+          "Theatre.js",
+          "https://github.com/theatre-js/theatre",
+          "Visual animation editor"
+        ],
+        [
+          "Tween.js",
+          "https://github.com/tweenjs/tween.js",
+          "Interpolation"
+        ],
+        [
+          "Maath",
+          "https://github.com/pmndrs/maath",
+          "Math and damping"
+        ]
+      ]
+    },
+    {
+      "name": "Partículas, fumaça, fogo e explosões",
+      "items": [
+        [
+          "TSParticles",
+          "https://github.com/tsparticles/tsparticles",
+          "2D particles and overlays"
+        ],
+        [
+          "Three.quarks",
+          "https://github.com/Alchemist0823/three.quarks",
+          "3D particles and VFX"
+        ],
+        [
+          "Three Nebula",
+          "https://github.com/creativelifeform/three-nebula",
+          "Particle emitters"
+        ],
+        [
+          "Three-VFX",
+          "https://github.com/mustache-dev/Three-VFX",
+          "Three.js visual effects"
+        ],
+        [
+          "Three.js Particle Fluids",
+          "https://github.com/dgreenheck/threejs-particle-fluids",
+          "Particle fluid simulation"
+        ]
+      ]
+    },
+    {
+      "name": "Água, oceanos, chuva e ambientes",
+      "items": [
+        [
+          "Three.js Examples",
+          "https://github.com/mrdoob/three.js/tree/dev/examples",
+          "Water, sky and reflections"
+        ],
+        [
+          "Drei",
+          "https://github.com/pmndrs/drei",
+          "Environment helpers"
+        ],
+        [
+          "Postprocessing",
+          "https://github.com/pmndrs/postprocessing",
+          "Bloom and depth of field"
+        ],
+        [
+          "LYGIA",
+          "https://github.com/patriciogonzalezvivo/lygia",
+          "Shader library"
+        ],
+        [
+          "WebGL Noise",
+          "https://github.com/stegu/webgl-noise",
+          "Procedural noise"
+        ]
+      ]
+    },
+    {
+      "name": "Física e destruição",
+      "items": [
+        [
+          "Cannon-es",
+          "https://github.com/pmndrs/cannon-es",
+          "Physics"
+        ],
+        [
+          "Rapier",
+          "https://github.com/dimforge/rapier",
+          "High-performance physics"
+        ],
+        [
+          "Ammo.js",
+          "https://github.com/kripken/ammo.js",
+          "Bullet physics"
+        ],
+        [
+          "Three Mesh BVH",
+          "https://github.com/gkjohnson/three-mesh-bvh",
+          "Spatial acceleration"
+        ],
+        [
+          "Three BVH CSG",
+          "https://github.com/gkjohnson/three-bvh-csg",
+          "Boolean geometry"
+        ]
+      ]
+    },
+    {
+      "name": "Modelos 3D, personagens e animações",
+      "items": [
+        [
+          "Quaternius",
+          "https://quaternius.com/",
+          "3D models"
+        ],
+        [
+          "Kenney",
+          "https://kenney.nl/assets",
+          "Game assets"
+        ],
+        [
+          "Poly Haven",
+          "https://polyhaven.com/",
+          "Models, textures and HDRIs"
+        ],
+        [
+          "ambientCG",
+          "https://ambientcg.com/",
+          "PBR materials"
+        ],
+        [
+          "Mixamo",
+          "https://www.mixamo.com/",
+          "Character animations"
+        ],
+        [
+          "Sketchfab",
+          "https://sketchfab.com/",
+          "3D models"
+        ],
+        [
+          "NASA 3D",
+          "https://nasa3d.arc.nasa.gov/",
+          "Space assets"
+        ],
+        [
+          "Smithsonian 3D",
+          "https://3d.si.edu/",
+          "Historical and scientific scans"
+        ]
+      ]
+    },
+    {
+      "name": "Renderização e exportação",
+      "items": [
+        [
+          "Playwright",
+          "https://github.com/microsoft/playwright",
+          "Browser capture"
+        ],
+        [
+          "Remotion",
+          "https://github.com/remotion-dev/remotion",
+          "Video composition"
+        ],
+        [
+          "FFmpeg",
+          "https://ffmpeg.org/",
+          "MP4 encoding"
+        ],
+        [
+          "glTF Transform",
+          "https://github.com/donmccurdy/glTF-Transform",
+          "GLB/GLTF optimization"
+        ]
+      ]
+    },
+    {
+      "name": "Referências e projetos",
+      "items": [
+        [
+          "Three.js Project Catalog",
+          "https://github.com/mrdoob/three.js/tree/dev/examples",
+          "Official examples"
+        ],
+        [
+          "Awesome Three.js",
+          "https://github.com/we-list/awesome-threejs",
+          "Curated resources"
+        ],
+        [
+          "Awesome 3D Web",
+          "https://github.com/ahmettasdemirusa/awesome-3d-web",
+          "3D web resources"
+        ],
+        [
+          "Open Source Three.js Projects",
+          "https://github.com/topics/threejs",
+          "GitHub topic directory"
+        ],
+        [
+          "React Three Examples",
+          "https://github.com/pmndrs/react-three-fiber/tree/master",
+          "R3F ecosystem"
+        ]
+      ]
+    }
+  ]
+}
