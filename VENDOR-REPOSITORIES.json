@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "purpose": "Repositórios GitHub identificados nas oito categorias do CATALOGO-COMPLETO.md. O workflow incorpora o código-fonte em vendor/; sites de assets não são repositórios de código.",
+  "repositories": [
+    [
+      "threejs",
+      "https://github.com/mrdoob/three.js.git",
+      "Motor 3D e exemplos oficiais"
+    ],
+    [
+      "react-three-fiber",
+      "https://github.com/pmndrs/react-three-fiber.git",
+      "Renderer React para Three.js"
+    ],
+    [
+      "drei",
+      "https://github.com/pmndrs/drei.git",
+      "Helpers para React Three Fiber"
+    ],
+    [
+      "postprocessing",
+      "https://github.com/pmndrs/postprocessing.git",
+      "Pós-processamento"
+    ],
+    [
+      "detect-gpu",
+      "https://github.com/pmndrs/detect-gpu.git",
+      "Detecção de capacidade da GPU"
+    ],
+    [
+      "gsap",
+      "https://github.com/greensock/GSAP.git",
+      "Animação e timelines"
+    ],
+    [
+      "camera-controls",
+      "https://github.com/yomotsu/camera-controls.git",
+      "Controles cinematográficos de câmera"
+    ],
+    [
+      "theatre",
+      "https://github.com/theatre-js/theatre.git",
+      "Timeline e direção visual"
+    ],
+    [
+      "tween-js",
+      "https://github.com/tweenjs/tween.js.git",
+      "Interpolação de animações"
+    ],
+    [
+      "maath",
+      "https://github.com/pmndrs/maath.git",
+      "Matemática e suavização"
+    ],
+    [
+      "tsparticles",
+      "https://github.com/tsparticles/tsparticles.git",
+      "Partículas 2D"
+    ],
+    [
+      "three-quarks",
+      "https://github.com/Alchemist0823/three.quarks.git",
+      "Partículas 3D"
+    ],
+    [
+      "three-nebula",
+      "https://github.com/creativelifeform/three-nebula.git",
+      "Emissores e partículas"
+    ],
+    [
+      "three-vfx",
+      "https://github.com/mustache-dev/Three-VFX.git",
+      "Efeitos visuais para Three.js"
+    ],
+    [
+      "threejs-particle-fluids",
+      "https://github.com/dgreenheck/threejs-particle-fluids.git",
+      "Fluidos com partículas"
+    ],
+    [
+      "lygia",
+      "https://github.com/patriciogonzalezvivo/lygia.git",
+      "Biblioteca de shaders"
+    ],
+    [
+      "webgl-noise",
+      "https://github.com/stegu/webgl-noise.git",
+      "Ruído procedural GLSL"
+    ],
+    [
+      "cannon-es",
+      "https://github.com/pmndrs/cannon-es.git",
+      "Física JavaScript"
+    ],
+    [
+      "rapier",
+      "https://github.com/dimforge/rapier.git",
+      "Motor de física"
+    ],
+    [
+      "ammo-js",
+      "https://github.com/kripken/ammo.js.git",
+      "Física Bullet"
+    ],
+    [
+      "three-mesh-bvh",
+      "https://github.com/gkjohnson/three-mesh-bvh.git",
+      "Aceleração espacial e raycasting"
+    ],
+    [
+      "three-bvh-csg",
+      "https://github.com/gkjohnson/three-bvh-csg.git",
+      "Operações booleanas em geometria"
+    ],
+    [
+      "gltf-transform",
+      "https://github.com/donmccurdy/glTF-Transform.git",
+      "Ferramentas para GLB/GLTF"
+    ],
+    [
+      "troika",
+      "https://github.com/protectwise/troika.git",
+      "Texto e utilitários 3D"
+    ],
+    [
+      "d3",
+      "https://github.com/d3/d3.git",
+      "Gráficos e visualização de dados"
+    ],
+    [
+      "howler",
+      "https://github.com/goldfire/howler.js.git",
+      "Áudio"
+    ],
+    [
+      "tone",
+      "https://github.com/Tonejs/Tone.js.git",
+      "Áudio e síntese"
+    ],
+    [
+      "maplibre-gl-js",
+      "https://github.com/maplibre/maplibre-gl-js.git",
+      "Mapas"
+    ],
+    [
+      "turf",
+      "https://github.com/Turfjs/turf.git",
+      "Geometria e cálculos geográficos"
+    ],
+    [
+      "playwright",
+      "https://github.com/microsoft/playwright.git",
+      "Automação e captura de navegador"
+    ],
+    [
+      "remotion",
+      "https://github.com/remotion-dev/remotion.git",
+      "Composição e renderização de vídeo"
+    ],
+    [
+      "awesome-threejs",
+      "https://github.com/we-list/awesome-threejs.git",
+      "Coleção de referências Three.js"
+    ],
+    [
+      "awesome-3d-web",
+      "https://github.com/ahmettasdemirusa/awesome-3d-web.git",
+      "Coleção de referências 3D web"
+    ]
+  ]
+}
