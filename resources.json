@@ -251,5 +251,97 @@
         ]
       ]
     }
+  ],
+  "asset_sites": [
+    [
+      "Poly Haven",
+      "https://polyhaven.com/models",
+      "Modelos realistas, materiais PBR e HDRIs; CC0."
+    ],
+    [
+      "Quaternius",
+      "https://quaternius.com/",
+      "Personagens, animais, cenários e kits low-poly; confira a licença do pack."
+    ],
+    [
+      "Kenney",
+      "https://kenney.nl/assets",
+      "Kits e modelos 3D para jogos; muitos assets CC0."
+    ],
+    [
+      "KayKit",
+      "https://kaylousberg.com/",
+      "Kits low-poly, personagens, ambientes e props; confirme licença por pack."
+    ],
+    [
+      "Sketchfab",
+      "https://sketchfab.com/search?features=downloadable&type=models",
+      "Modelos baixáveis; licença varia por modelo."
+    ],
+    [
+      "Poly Pizza",
+      "https://poly.pizza/",
+      "Modelos low-poly; confirme CC0/CC-BY e atribuição."
+    ],
+    [
+      "ambientCG",
+      "https://ambientcg.com/",
+      "Materiais PBR, texturas e HDRIs; CC0."
+    ],
+    [
+      "Mixamo",
+      "https://www.mixamo.com/",
+      "Rigging e animações humanoides; observe os termos Adobe."
+    ],
+    [
+      "NASA 3D Resources",
+      "https://nasa3d.arc.nasa.gov/",
+      "Modelos de planetas, satélites, sondas e foguetes; verifique direitos de terceiros."
+    ],
+    [
+      "Smithsonian 3D",
+      "https://3d.si.edu/",
+      "Digitalizações históricas e científicas; direitos variam por item."
+    ],
+    [
+      "OpenGameArt",
+      "https://opengameart.org/",
+      "Modelos, texturas e outros assets; licenças variadas."
+    ],
+    [
+      "itch.io 3D assets",
+      "https://itch.io/game-assets/free/tag-3d",
+      "Packs gratuitos; licença definida por cada criador."
+    ],
+    [
+      "CGTrader Free",
+      "https://www.cgtrader.com/free-3d-models",
+      "Modelos de várias categorias; confira licença individual."
+    ],
+    [
+      "TurboSquid Free",
+      "https://www.turbosquid.com/Search/3D-Models/free",
+      "Modelos 3D gratuitos; confira licença e redistribuição."
+    ],
+    [
+      "Fab",
+      "https://www.fab.com/",
+      "Modelos, ambientes e materiais; licença por produto."
+    ],
+    [
+      "BlenderKit",
+      "https://www.blenderkit.com/",
+      "Modelos, materiais e HDRIs; gratuito e pago, licença por asset."
+    ],
+    [
+      "Blend Swap",
+      "https://www.blendswap.com/",
+      "Projetos e modelos Blender; licença por envio."
+    ],
+    [
+      "3D Valley",
+      "https://3dvalley.com/library",
+      "Modelos, texturas, HDRIs e outros assets; confira os termos e a licença de cada item."
+    ]
   ]
 }
