@@ -204,3 +204,12 @@ Antes de colocar um arquivo no vídeo ou projeto:
 5. Registre nome, autor, URL, licença e data de download no arquivo `ASSET-LICENSE-REGISTER.csv` criado pelo instalador.
 
 Os sites são fontes externas: o instalador não baixa todos os modelos automaticamente. Escolha somente os arquivos necessários para cada cena.
+
+
+## 10. Incorporar os repositórios GitHub no próprio projeto
+
+O arquivo `VENDOR-REPOSITORIES.json` contém o manifesto dos repositórios de código identificados nas categorias deste catálogo. O workflow `.github/workflows/vendor-upstreams.yml` permite incorporar as cópias de código-fonte em `vendor/`, sem usar submódulos.
+
+Para iniciar: abra **Actions → Vendor upstream repositories → Run workflow** no GitHub. Ao concluir, consulte `VENDOR-REPORT.md` para identificar quais projetos foram incorporados, quais foram ignorados por não apresentarem aviso/licença reconhecível na raiz e quais falharam.
+
+**Limites:** o processo baixa o estado atual da branch padrão com histórico raso; não inclui todo o histórico Git, submódulos, objetos Git LFS externos ou bibliotecas de assets dos sites listados na seção 9. A presença de um arquivo LICENSE não substitui a análise das permissões e obrigações de cada licença. O instalador existente ainda usa npm para dependências JavaScript; transformar todas as cópias vendorizadas em dependências locais requer integração e testes adicionais.
